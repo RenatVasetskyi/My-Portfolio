@@ -25,12 +25,12 @@ Hyper-casual number runner: collect number gates, grow your count into an army, 
 ### Airborne Rivals: Speedsters — Online Plane Racing
 Online plane racing with tilt controls, vehicle upgrades, and racing against opponents.
 
-<img src="media/airborne-rivals/1.png" width="260"> <img src="media/airborne-rivals/2.png" width="260"> <img src="media/airborne-rivals/3.png" width="260">
+<img src="media/airborne-rivals/1.png" width="260"> <img src="media/airborne-rivals/2.png" width="260"> <img src="media/airborne-rivals/3.png" width="260"> <img src="media/airborne-rivals/4.png" width="260">
 
 ### Airport Travel Sim — Packing & Security
 Casual airport simulation: pack a suitcase with the right items, verify travel documents, and pass airport security.
 
-<img src="media/airport-sim/1.png" width="260"> <img src="media/airport-sim/2.png" width="260"> <img src="media/airport-sim/3.png" width="260">
+<img src="media/airport-sim/1.png" width="260"> <img src="media/airport-sim/2.png" width="260"> <img src="media/airport-sim/3.png" width="260"> <img src="media/airport-sim/4.png" width="260">
 
 ### Lucky Green — Kids Mini-Game
 A casual kids mini-game with a story mode, a fortune wheel, a shop, and a quiz puzzle.
@@ -40,12 +40,12 @@ A casual kids mini-game with a story mode, a fortune wheel, a shop, and a quiz p
 ### Casino Games Collection — Slots, Crash & Video Poker
 A collection of casino-style games: slot machines with paylines and wilds, a crash/aviator game, and video poker with a full paytable.
 
-<img src="media/casino-collection/1.png" width="260"> <img src="media/casino-collection/2.png" width="260"> <img src="media/casino-collection/3.png" width="260">
+<img src="media/casino-collection/1.png" width="260"> <img src="media/casino-collection/2.png" width="260"> <img src="media/casino-collection/3.png" width="260"> <img src="media/casino-collection/4.png" width="260"> <img src="media/casino-collection/5.png" width="260">
 
 ### Slots Collection — Themed Slot Machines
 Several themed slot machines with reels, bet control, and an upgrade system.
 
-<img src="media/slots-collection/1.jpg" width="260"> <img src="media/slots-collection/2.jpg" width="260"> <img src="media/slots-collection/3.jpg" width="260">
+<img src="media/slots-collection/1.jpg" width="260"> <img src="media/slots-collection/2.jpg" width="260"> <img src="media/slots-collection/3.jpg" width="260"> <img src="media/slots-collection/4.jpg" width="260"> <img src="media/slots-collection/5.jpg" width="260"> <img src="media/slots-collection/6.jpg" width="260"> <img src="media/slots-collection/7.jpg" width="260">
 
 ## Open-Source Code Samples (full source in this repository)
 
