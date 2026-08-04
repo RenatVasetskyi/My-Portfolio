@@ -22,7 +22,7 @@ https://github.com/user-attachments/assets/e51296c0-a4b8-482e-9851-877559f158d2
 ### Number Runner — Merge & Battle
 Hyper-casual number runner: collect number gates, grow your count into an army, and battle the opponent.
 
-https://github.com/user-attachments/assets/21871621-47a0-4224-b9bf-c0cad0342c5e
+https://github.com/user-attachments/assets/91911456-0973-4fae-ab57-c19f308b7462
 
 ### Airborne Rivals: Speedsters — Online Plane Racing
 Online plane racing with tilt controls, vehicle upgrades, and racing against opponents.
@@ -37,7 +37,7 @@ Casual airport simulation: pack a suitcase with the right items, verify travel d
 ### Lucky Green — Kids Mini-Game
 A casual kids mini-game with a story mode, a fortune wheel, a shop, and a quiz puzzle.
 
-https://github.com/user-attachments/assets/91911456-0973-4fae-ab57-c19f308b7462
+https://github.com/user-attachments/assets/21871621-47a0-4224-b9bf-c0cad0342c5e
 
 ### Casino Games Collection — Slots, Crash & Video Poker
 A collection of casino-style games: slot machines with paylines and wilds, a crash/aviator game, and video poker with a full paytable.
