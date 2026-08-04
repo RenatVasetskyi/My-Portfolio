@@ -1,27 +1,75 @@
-# My Portfolio
+# Unity Portfolio
 
-This repository contains non-commercial Unity mini-projects created by me to demonstrate my coding style, architecture approach, gameplay implementation, UI workflows, and mobile game development experience.
+Games and Unity code samples.
 
-These projects are not commercial releases and are not copies of any company-owned games. They are small portfolio samples built specifically to show how I structure Unity projects, write C# code, organize gameplay systems, work with UI, and approach mobile-oriented development.
+This page shows two things: **commercial games** I've worked on (shown as visuals only, because their code is company-owned or under NDA), and **open-source projects** with the full source code included in this repository.
 
-## Disclaimer
+## ⭐ Featured Project — Sling Ring (3D Arena Game)
 
-All source code in this repository was written manually by me.
+A 3D mobile arena game built in Unity 6 (URP): real-time rope/slingshot combat, enemy AI on state machines, camera shake and slow-motion, object pooling, and a Zenject architecture. Full source is in its own repository.
 
-I did not use AI coding tools, AI code review tools, or AI-generated code for the implementation. The purpose of this repository is to show my own coding style, architecture decisions, problem-solving approach, and how I think when building Unity systems.
+▶ [Gameplay video](media/sling-ring/1.mp4) · [Source code repository](https://github.com/RenatVasetskyi/Sling-Ring)
 
-AI and stock tools were used only for selected visual `.png` assets, such as concept images or placeholder art. These assets may include materials generated or prepared with tools such as Midjourney, Figma AI, or Freepik.
+## Commercial Games (visuals only — code is company-owned / under NDA)
 
-## Purpose
+### Airborne Rivals: Speedsters — Online Plane Racing
+Online plane racing with tilt controls, vehicle upgrades, and racing against opponents.
 
-The goal of this portfolio is to provide technical proof of my Unity experience through small, focused projects that demonstrate:
+<img src="media/airborne-rivals/1.png" width="260"> <img src="media/airborne-rivals/2.png" width="260"> <img src="media/airborne-rivals/3.png" width="260">
 
-- Gameplay systems
-- Mobile UI flows
-- Project architecture
-- Clean C# code
-- Object pooling
-- State machines
-- Economy and progression logic
-- Performance-conscious mobile development
-- Unity workflow and scene organization
+### Airport Travel Sim — Packing & Security
+Casual airport simulation: pack a suitcase with the right items, verify travel documents, and pass airport security.
+
+<img src="media/airport-sim/1.png" width="260"> <img src="media/airport-sim/2.png" width="260"> <img src="media/airport-sim/3.png" width="260">
+
+### Casino Games Collection — Slots, Crash & Video Poker
+A collection of casino-style games: slot machines with paylines and wilds, a crash/aviator game, and video poker with a full paytable.
+
+<img src="media/casino-collection/1.png" width="260"> <img src="media/casino-collection/2.png" width="260"> <img src="media/casino-collection/3.png" width="260">
+
+### Slots Collection — Themed Slot Machines
+Several themed slot machines with reels, bet control, and an upgrade system.
+
+<img src="media/slots-collection/1.jpg" width="260"> <img src="media/slots-collection/2.jpg" width="260"> <img src="media/slots-collection/3.jpg" width="260">
+
+### Car Parking Jam — Traffic Sort Puzzle
+Tap vehicles to clear a traffic jam so colored passengers can board their matching cars.
+
+▶ [Gameplay video](media/car-parking-jam/1.mp4)
+
+### Number Runner — Merge & Battle
+Hyper-casual number runner: collect number gates, grow your count into an army, and battle the opponent.
+
+▶ [Gameplay video](media/number-runner/1.mp4)
+
+### Lucky Green — Kids Mini-Game
+A casual kids mini-game with a story mode, a fortune wheel, a shop, and a quiz puzzle.
+
+▶ [Gameplay video](media/lucky-green/1.mp4)
+
+## Open-Source Code Samples (full source in this repository)
+
+**Games & prototypes:**
+
+- [Fishing](./Fishing) — casual fishing game with rods, hooks, and line tension. ▶ [Video](media/fishing/1.mp4)
+- [Basketball 3D](./Basketball3D) — 3D basketball with shooting and scoring.
+- [Ice Cream Creator](./Ice%20Cream%20Creator) — casual "make your own ice cream" game.
+- [Sweet Adventure](./Sweet%20Adventure) — casual adventure with level progression.
+- [Card History Game](./Card%20History%20Game) — card-based game with a clean card system.
+- [Bridge Race Prototype](./Bridge%20Race%20Test%20Gameplay%20Mechanic%20Prototype) — bridge-race runner mechanic prototype.
+
+**Architecture & systems:**
+
+- [Design Patterns Stack](./Design%20Patterns%20Stack) — creational, structural, behavioural, and UI patterns.
+- [Event Bus](./Event%20Bus) — decoupled event bus for system communication.
+- [Object Pooling](./Object%20Pooling) — reusable object pooling system.
+- [A* Algorithm](./A%20Star%20Algorithm) — A* pathfinding implementation.
+- [Architecture Sample](./Architecture-Test-Team-Lead-Unity) — clean, layered project structure.
+
+## Tech Stack
+
+Unity · C# · .NET/Mono · SOLID · Design Patterns · Dependency Injection · State Machines · Object Pooling · Mobile Optimization · Git
+
+## Notes
+
+The open-source code here is original and written by hand, and is not a copy of any commercial game. Commercial titles are shown as visuals only, because their code is company-owned or under NDA. Some `.png` assets are placeholder or stock art.
