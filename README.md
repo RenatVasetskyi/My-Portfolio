@@ -8,19 +8,21 @@ This page shows two things: **commercial games** I've worked on (shown as visual
 
 A 3D mobile arena game built in Unity 6 (URP): real-time rope/slingshot combat, enemy AI on state machines, camera shake and slow-motion, object pooling, and a Zenject architecture. Full source is in its own repository.
 
-▶ [Gameplay video](media/sling-ring/1.mp4) · [Source code repository](https://github.com/RenatVasetskyi/Sling-Ring)
+<img src="media/sling-ring/1.gif" width="360">
+
+[Source code repository](https://github.com/RenatVasetskyi/Sling-Ring)
 
 ## Commercial Games (visuals only — code is company-owned / under NDA)
 
 ### Car Parking Jam — Traffic Sort Puzzle
 Tap vehicles to clear a traffic jam so colored passengers can board their matching buses and cars.
 
-▶ [Gameplay video](media/car-parking-jam/1.mp4)
+<img src="media/car-parking-jam/1.gif" width="320">
 
 ### Number Runner — Merge & Battle
 Hyper-casual number runner: collect number gates, grow your count into an army, and battle the opponent.
 
-▶ [Gameplay video](media/number-runner/1.mp4)
+<img src="media/number-runner/1.gif" width="360">
 
 ### Airborne Rivals: Speedsters — Online Plane Racing
 Online plane racing with tilt controls, vehicle upgrades, and racing against opponents.
@@ -30,12 +32,12 @@ Online plane racing with tilt controls, vehicle upgrades, and racing against opp
 ### Airport Travel Sim — Packing & Security
 Casual airport simulation: pack a suitcase with the right items, verify travel documents, and pass airport security.
 
-<img src="media/airport-sim/1.png" width="260"> <img src="media/airport-sim/2.png" width="260"> <img src="media/airport-sim/3.png" width="260"> <img src="media/airport-sim/4.png" width="260">
+<img src="media/airport-sim/1.png" width="260"> <img src="media/airport-sim/2.png" width="260"> <img src="media/airport-sim/3.png" width="260">
 
 ### Lucky Green — Kids Mini-Game
 A casual kids mini-game with a story mode, a fortune wheel, a shop, and a quiz puzzle.
 
-▶ [Gameplay video](media/lucky-green/1.mp4)
+<img src="media/lucky-green/1.gif" width="320">
 
 ### Casino Games Collection — Slots, Crash & Video Poker
 A collection of casino-style games: slot machines with paylines and wilds, a crash/aviator game, and video poker with a full paytable.
@@ -51,7 +53,7 @@ Several themed slot machines with reels, bet control, and an upgrade system.
 
 **Games & prototypes:**
 
-- [Fishing](./Fishing) — casual fishing game with rods, hooks, and line tension. ▶ [Video](media/fishing/1.mp4)
+- [Fishing](./Fishing) — casual fishing game with rods, hooks, and line tension.<br><img src="media/fishing/1.gif" width="300">
 - [Basketball 3D](./Basketball3D) — 3D basketball with shooting and scoring.
 - [Ice Cream Creator](./Ice%20Cream%20Creator) — casual "make your own ice cream" game.
 - [Sweet Adventure](./Sweet%20Adventure) — casual adventure with level progression.
