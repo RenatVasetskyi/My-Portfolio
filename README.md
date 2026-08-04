@@ -8,7 +8,7 @@ This page shows two things: **commercial games** I've worked on (shown as visual
 
 A 3D mobile arena game built in Unity 6 (URP): real-time rope/slingshot combat, enemy AI on state machines, camera shake and slow-motion, object pooling, and a Zenject architecture. Full source is in its own repository.
 
-<img src="media/sling-ring/1.gif" width="360">
+🎬 _Drag the gameplay video here (in the GitHub README editor)_
 
 [Source code repository](https://github.com/RenatVasetskyi/Sling-Ring)
 
@@ -17,12 +17,12 @@ A 3D mobile arena game built in Unity 6 (URP): real-time rope/slingshot combat, 
 ### Car Parking Jam — Traffic Sort Puzzle
 Tap vehicles to clear a traffic jam so colored passengers can board their matching buses and cars.
 
-<img src="media/car-parking-jam/1.gif" width="320">
+🎬 _Drag the gameplay video here (in the GitHub README editor)_
 
 ### Number Runner — Merge & Battle
 Hyper-casual number runner: collect number gates, grow your count into an army, and battle the opponent.
 
-<img src="media/number-runner/1.gif" width="360">
+🎬 _Drag the gameplay video here (in the GitHub README editor)_
 
 ### Airborne Rivals: Speedsters — Online Plane Racing
 Online plane racing with tilt controls, vehicle upgrades, and racing against opponents.
@@ -37,7 +37,7 @@ Casual airport simulation: pack a suitcase with the right items, verify travel d
 ### Lucky Green — Kids Mini-Game
 A casual kids mini-game with a story mode, a fortune wheel, a shop, and a quiz puzzle.
 
-<img src="media/lucky-green/1.gif" width="320">
+🎬 _Drag the gameplay video here (in the GitHub README editor)_
 
 ### Casino Games Collection — Slots, Crash & Video Poker
 A collection of casino-style games: slot machines with paylines and wilds, a crash/aviator game, and video poker with a full paytable.
@@ -53,7 +53,7 @@ Several themed slot machines with reels, bet control, and an upgrade system.
 
 **Games & prototypes:**
 
-- [Fishing](./Fishing) — casual fishing game with rods, hooks, and line tension.<br><img src="media/fishing/1.gif" width="300">
+- [Fishing](./Fishing) — casual fishing game with rods, hooks, and line tension. 🎬 _(drag gameplay video here)_
 - [Basketball 3D](./Basketball3D) — 3D basketball with shooting and scoring.
 - [Ice Cream Creator](./Ice%20Cream%20Creator) — casual "make your own ice cream" game.
 - [Sweet Adventure](./Sweet%20Adventure) — casual adventure with level progression.
