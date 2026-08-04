@@ -12,6 +12,16 @@ A 3D mobile arena game built in Unity 6 (URP): real-time rope/slingshot combat, 
 
 ## Commercial Games (visuals only — code is company-owned / under NDA)
 
+### Car Parking Jam — Traffic Sort Puzzle
+Tap vehicles to clear a traffic jam so colored passengers can board their matching buses and cars.
+
+▶ [Gameplay video](media/car-parking-jam/1.mp4)
+
+### Number Runner — Merge & Battle
+Hyper-casual number runner: collect number gates, grow your count into an army, and battle the opponent.
+
+▶ [Gameplay video](media/number-runner/1.mp4)
+
 ### Airborne Rivals: Speedsters — Online Plane Racing
 Online plane racing with tilt controls, vehicle upgrades, and racing against opponents.
 
@@ -22,6 +32,11 @@ Casual airport simulation: pack a suitcase with the right items, verify travel d
 
 <img src="media/airport-sim/1.png" width="260"> <img src="media/airport-sim/2.png" width="260"> <img src="media/airport-sim/3.png" width="260">
 
+### Lucky Green — Kids Mini-Game
+A casual kids mini-game with a story mode, a fortune wheel, a shop, and a quiz puzzle.
+
+▶ [Gameplay video](media/lucky-green/1.mp4)
+
 ### Casino Games Collection — Slots, Crash & Video Poker
 A collection of casino-style games: slot machines with paylines and wilds, a crash/aviator game, and video poker with a full paytable.
 
@@ -31,21 +46,6 @@ A collection of casino-style games: slot machines with paylines and wilds, a cra
 Several themed slot machines with reels, bet control, and an upgrade system.
 
 <img src="media/slots-collection/1.jpg" width="260"> <img src="media/slots-collection/2.jpg" width="260"> <img src="media/slots-collection/3.jpg" width="260">
-
-### Car Parking Jam — Traffic Sort Puzzle
-Tap vehicles to clear a traffic jam so colored passengers can board their matching cars.
-
-▶ [Gameplay video](media/car-parking-jam/1.mp4)
-
-### Number Runner — Merge & Battle
-Hyper-casual number runner: collect number gates, grow your count into an army, and battle the opponent.
-
-▶ [Gameplay video](media/number-runner/1.mp4)
-
-### Lucky Green — Kids Mini-Game
-A casual kids mini-game with a story mode, a fortune wheel, a shop, and a quiz puzzle.
-
-▶ [Gameplay video](media/lucky-green/1.mp4)
 
 ## Open-Source Code Samples (full source in this repository)
 
@@ -64,7 +64,6 @@ A casual kids mini-game with a story mode, a fortune wheel, a shop, and a quiz p
 - [Event Bus](./Event%20Bus) — decoupled event bus for system communication.
 - [Object Pooling](./Object%20Pooling) — reusable object pooling system.
 - [A* Algorithm](./A%20Star%20Algorithm) — A* pathfinding implementation.
-- [Architecture Sample](./Architecture-Test-Team-Lead-Unity) — clean, layered project structure.
 
 ## Tech Stack
 
