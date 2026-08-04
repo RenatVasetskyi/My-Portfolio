@@ -2,7 +2,9 @@
 
 Games and Unity code samples.
 
-This page shows two things: **commercial games** I've worked on (shown as visuals only, because their code is company-owned or under NDA), and **open-source projects** with the full source code included in this repository.
+This is only a small, shareable part of my work. Most of my larger and more complex projects are commercial, and I can't disclose or show them publicly yet, since they're company-owned, under NDA, or still in active development.
+
+What's here is what I can share openly: a few **commercial games** shown as visuals only (their code is closed or under NDA), and **open-source projects** with the full source code included in this repository. I'm always happy to talk through the bigger projects directly on a call.
 
 ## ⭐ Featured Project — Sling Ring (3D Arena Game)
 
