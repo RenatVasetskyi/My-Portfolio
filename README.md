@@ -36,11 +36,6 @@ A casual kids mini-game with a story mode, a fortune wheel, a shop, and a quiz p
 
 https://github.com/user-attachments/assets/21871621-47a0-4224-b9bf-c0cad0342c5e
 
-### Casino Games Collection — Slots, Crash & Video Poker
-A collection of casino-style games: slot machines with paylines and wilds, a crash/aviator game, and video poker with a full paytable.
-
-<img src="media/casino-collection/1.png" width="260"> <img src="media/casino-collection/2.png" width="260"> <img src="media/casino-collection/3.png" width="260"> <img src="media/casino-collection/4.png" width="260"> <img src="media/casino-collection/5.png" width="260">
-
 ## Open-Source Code Samples (full source in this repository)
 
 **Games & prototypes:**
