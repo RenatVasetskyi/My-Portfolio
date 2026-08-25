@@ -26,11 +26,6 @@ Hyper-casual number runner: collect number gates, grow your count into an army, 
 
 https://github.com/user-attachments/assets/91911456-0973-4fae-ab57-c19f308b7462
 
-### Airborne Rivals: Speedsters — Online Plane Racing
-Online plane racing with tilt controls, vehicle upgrades, and racing against opponents.
-
-<img src="media/airborne-rivals/1.png" width="260"> <img src="media/airborne-rivals/2.png" width="260"> <img src="media/airborne-rivals/3.png" width="260"> <img src="media/airborne-rivals/4.png" width="260">
-
 ### Airport Travel Sim — Packing & Security
 Casual airport simulation: pack a suitcase with the right items, verify travel documents, and pass airport security.
 
@@ -46,18 +41,9 @@ A collection of casino-style games: slot machines with paylines and wilds, a cra
 
 <img src="media/casino-collection/1.png" width="260"> <img src="media/casino-collection/2.png" width="260"> <img src="media/casino-collection/3.png" width="260"> <img src="media/casino-collection/4.png" width="260"> <img src="media/casino-collection/5.png" width="260">
 
-### Slots Collection — Themed Slot Machines
-Several themed slot machines with reels, bet control, and an upgrade system.
-
-<img src="media/slots-collection/1.jpg" width="260"> <img src="media/slots-collection/2.jpg" width="260"> <img src="media/slots-collection/3.jpg" width="260"> <img src="media/slots-collection/4.jpg" width="260"> <img src="media/slots-collection/5.jpg" width="260"> <img src="media/slots-collection/6.jpg" width="260"> <img src="media/slots-collection/7.jpg" width="260">
-
 ## Open-Source Code Samples (full source in this repository)
 
 **Games & prototypes:**
-
-- [Fishing](./Fishing) — casual fishing game with rods, hooks, and line tension.
-
-https://github.com/user-attachments/assets/0ed931f6-262a-41ba-a9fc-619350e277f0
 
 - [Basketball 3D](./Basketball3D) — 3D basketball with shooting and scoring.
 - [Ice Cream Creator](./Ice%20Cream%20Creator) — casual "make your own ice cream" game.
