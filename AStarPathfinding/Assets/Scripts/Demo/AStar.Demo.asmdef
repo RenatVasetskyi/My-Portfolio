@@ -1,0 +1,8 @@
+{
+    "name": "AStar.Demo",
+    "rootNamespace": "Demo",
+    "references": [
+        "AStar.Pathfinding"
+    ],
+    "autoReferenced": true
+}

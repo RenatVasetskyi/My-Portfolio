@@ -1,62 +1,76 @@
-# Unity Portfolio
+# Renat Vasetskyi
 
-Games and Unity code samples.
+Senior Unity Developer / Team Lead, mobile F2P
 
-This is only a small, shareable part of my work. Most of my larger and more complex projects are commercial, and I can't disclose or show them publicly yet, since they're company-owned, under NDA, or still in active development.
+I have been making mobile games in Unity for more than six years, from gameplay and UI on Mighty DOOM to a puzzle with 1M+ downloads and an idle tycoon built from scratch. At Boosta I hired and led a team of four Unity developers and kept writing code.
 
-What's here is what I can share openly: a few **commercial games** shown as visuals only (their code is closed or under NDA), and **open-source projects** with the full source code included in this repository. I'm always happy to talk through the bigger projects directly on a call.
+[LinkedIn](https://www.linkedin.com/in/renat-vasetskyi-398034248) · [renat.zayika@gmail.com](mailto:renat.zayika@gmail.com)
 
-## ⭐ Featured Project — Sling Ring (3D Arena Game)
+## Code
 
-A 3D mobile arena game built in Unity 6 (URP): real-time rope/slingshot combat, enemy AI on state machines, camera shake and slow-motion, object pooling, and a Zenject architecture. Full source is in its own repository.
+### [Sling Ring](https://github.com/RenatVasetskyi/Sling-Ring)
 
-https://github.com/user-attachments/assets/2124a6f1-7ef8-433e-9007-b14c656ac37c
+A 3D arena brawler where the weapon is a rope. It shows how I structure a whole game: five assemblies with one-way dependencies, separate app and match scopes in Zenject, enemies built from state classes, and 237 automated tests.
 
-[Source code repository](https://github.com/RenatVasetskyi/Sling-Ring)
+Start with [LassoOrbit.cs](https://github.com/RenatVasetskyi/Sling-Ring/blob/main/Sling%20Ring/Assets/Scripts/Game/Combat/LassoOrbit.cs): the main mechanic as plain C#, under unit tests.
 
-## Commercial Games (visuals only — code is company-owned / under NDA)
+### [Bridge Race](BridgeRace)
 
-### Car Parking Jam — Traffic Sort Puzzle
-Tap vehicles to clear a traffic jam so colored passengers can board their matching buses and cars.
+My version of the core mechanic of the mobile game Bridge Race, with a bot opponent. It shows asynchronous scene loading that can be cancelled and releases every Addressables handle it takes.
 
-https://github.com/user-attachments/assets/e51296c0-a4b8-482e-9851-877559f158d2
+Start with [LoadSceneState.cs](BridgeRace/Assets/Scripts/Architecture/States/LoadSceneState.cs).
 
-### Number Runner — Merge & Battle
-Hyper-casual number runner: collect number gates, grow your count into an army, and battle the opponent.
+### [A* pathfinding](AStarPathfinding)
 
-https://github.com/user-attachments/assets/91911456-0973-4fae-ab57-c19f308b7462
+Grid search with a binary heap, based on Sebastian Lague's tutorial. It shows how I test an algorithm: on 200 random maps the path must cost the same as the one from an exhaustive search.
 
-### Airport Travel Sim — Packing & Security
-Casual airport simulation: pack a suitcase with the right items, verify travel documents, and pass airport security.
+Start with [PathFinderTests.cs](AStarPathfinding/Assets/Tests/EditMode/PathFinderTests.cs).
 
-<img src="media/airport-sim/1.png" width="260"> <img src="media/airport-sim/2.png" width="260"> <img src="media/airport-sim/3.png" width="260">
+## Commercial work
 
-### Lucky Green — Kids Mini-Game
-A casual kids mini-game with a story mode, a fortune wheel, a shop, and a quiz puzzle.
+The code of these games belongs to the studios.
 
-https://github.com/user-attachments/assets/21871621-47a0-4224-b9bf-c0cad0342c5e
+### Train Tycoon, Factura
 
-## Open-Source Code Samples (full source in this repository)
+An idle tycoon for iOS and Android: ships bring passengers to a port, and trains carry them to 11 European cities that the player builds. Not released yet. I worked on it from the first day, owned the Unity development and wrote almost all of the game code. The rail module (track graph, pathfinding and traffic) came from a colleague; the depots, stops and boarding around it are mine.
 
-**Games & prototypes:**
+- 300+ passengers active at once at a stable 60 FPS, measured in a release build on a Samsung Galaxy A16 with 4 GB of RAM (99th percentile frame time 16.8 ms).
+- A route planner that lets ships share the port without stopping. It cut ship overlap by about 90%.
+- A save system that uses server time and stays compatible when the data changes.
 
-- [Basketball 3D](./Basketball3D) — 3D basketball with shooting and scoring.
-- [Ice Cream Creator](./Ice%20Cream%20Creator) — casual "make your own ice cream" game.
-- [Sweet Adventure](./Sweet%20Adventure) — casual adventure with level progression.
-- [Card History Game](./Card%20History%20Game) — card-based game with a clean card system.
-- [Bridge Race Prototype](./Bridge%20Race%20Test%20Gameplay%20Mechanic%20Prototype) — bridge-race runner mechanic prototype.
+### [Super Dispatcher: Traffic Jam](https://play.google.com/store/apps/details?id=com.puzzle.cargame.busjam.trafficjam), Boosta
 
-**Architecture & systems:**
+A colour-sort puzzle with 1M+ downloads on Google Play, published by Shoyo Mobi Tech. I was the only Unity developer and wrote all of the code.
 
-- [Design Patterns Stack](./Design%20Patterns%20Stack) — creational, structural, behavioural, and UI patterns.
-- [Event Bus](./Event%20Bus) — decoupled event bus for system communication.
-- [Object Pooling](./Object%20Pooling) — reusable object pooling system.
-- [A* Algorithm](./A%20Star%20Algorithm) — A* pathfinding implementation.
+- Vehicles that drive out along their arrow and block each other.
+- Passengers matched to vehicles by colour, parking slots and rewarded extras.
+- About six months of support after the release.
 
-## Tech Stack
+### Online billiards, Braza
 
-Unity · C# · .NET/Mono · SOLID · Design Patterns · Dependency Injection · State Machines · Object Pooling · Mobile Optimization · Git
+A released 1v1 billiards game with real physics, on Photon.
 
-## Notes
+- Rooms with friend invites, coin stakes, a turn timer and reconnection to a running match.
+- Ball physics simulated on one client and synced to the other with interpolation.
 
-The open-source code here is original and written by hand, and is not a copy of any commercial game. Commercial titles are shown as visuals only, because their code is company-owned or under NDA. Some `.png` assets are placeholder or stock art.
+### Mighty DOOM, Alpha Dog Games
+
+A mobile DOOM roguelite, shut down in 2024. I was a gameplay and UI developer in a team of about 25.
+
+- Pickups and temporary upgrades inside a run: how they are granted, stack and expire.
+- Damage calculation, auto-aim and target selection for one-thumb controls.
+- The combat HUD, the store, crates and reward screens.
+
+### Airport Travel Sim
+
+A casual simulation: pack the suitcase, check the documents and pass airport security. I did all of the Unity development, in a team with a 3D artist, a UI designer, QA and a project manager.
+
+<img src="media/airport-sim/1.png" width="200" alt="Airport Travel Sim, screenshot 1"> <img src="media/airport-sim/2.png" width="200" alt="Airport Travel Sim, screenshot 2"> <img src="media/airport-sim/3.png" width="200" alt="Airport Travel Sim, screenshot 3">
+
+## Team lead
+
+At Boosta (2025 to 2026) I hired and led four Unity developers: technical interviews, onboarding, one-on-ones, code reviews, estimation and planning. About 70% of my time was still hands-on development. I also maintained CI/CD and unit tests, wrote the technical documentation we used for onboarding, and introduced AI-assisted development and trained the team to use it.
+
+## Stack
+
+Unity 6, C#, URP, VContainer, Zenject, UniTask, Addressables, Photon, Spine, DOTween, NUnit, NSubstitute, Firebase, AppLovin MAX, Unity IAP, Adjust.
