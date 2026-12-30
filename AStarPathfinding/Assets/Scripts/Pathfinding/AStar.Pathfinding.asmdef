@@ -1,0 +1,7 @@
+{
+    "name": "AStar.Pathfinding",
+    "rootNamespace": "Pathfinding",
+    "references": [],
+    "autoReferenced": false,
+    "noEngineReferences": true
+}
